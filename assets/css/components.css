@@ -323,7 +323,7 @@ Ready Components Stylesheet
 }
 
 /* .wptb-page-heading .wptb-item--inner::after {
-    content: url('../img/more/circle.png');
+    content: url('img/more/circle.png');
     position: absolute;
     top: 50%;
     transform: translateY(-50%);

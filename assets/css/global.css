@@ -1278,7 +1278,7 @@ input[type="submit"]:hover {
 }
 
 .btn-five .btn-wrap .text-second:after {
-    content: url('../img/more/arrow-right-long-light.png');
+    content: url('img/more/arrow-right-long-light.png');
     left: -22px;
 }
 

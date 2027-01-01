@@ -318,7 +318,7 @@
 
 @media screen and (min-width: 992px) {
     .wptb-work-process-one--inner::before {
-        content: url('../img/line.png');
+        content: url('img/line.png');
         position: absolute;
         top: 25%;
         left: 50%;
@@ -1343,7 +1343,7 @@
 }
 
 .wptb-product-list .widget-title::before {
-    content: url(../img/more/divider.svg);
+    content: url(img/more/divider.svg);
 }
 
 .wptb-product-list .widget-title::after {
@@ -1428,7 +1428,7 @@
 
 .theme-style--gradient {
     background-color: #13161C;
-    background-image: url('../img/background/bg-14.png');
+    background-image: url('img/background/bg-14.png');
     background-repeat: no-repeat;
     background-size: 100% 60%;
 }
@@ -2462,12 +2462,12 @@ body.theme-style--brown {
 }
 
 .theme-style--green .wptb-testimonial-one .wptb-swiper-navigation.style1 .swiper-button-prev:after {
-    content: url('../img/more/arrow-left-long.png');
+    content: url('img/more/arrow-left-long.png');
     right: -15px;
 }
 
 .theme-style--green .wptb-testimonial-one .wptb-swiper-navigation.style1 .swiper-button-next:after {
-    content: url('../img/more/arrow-right-long.png');
+    content: url('img/more/arrow-right-long.png');
     left: -15px;
 }
 

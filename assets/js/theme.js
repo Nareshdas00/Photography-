@@ -1138,9 +1138,9 @@ Description: Kimono - Photography Agency
         // var myAnimation = new hoverEffect({
         //     parent: document.querySelector('.liquid-distortion'),
         //     intensity: 0.3,
-        //     image1: '../img/slider/10.jpg',
-        //     image2: '../img/slider/11.jpg',
-        //     displacementImage: '../img/slider/displacement/1.jpg'
+        //     image1: 'img/slider/10.jpg',
+        //     image2: 'img/slider/11.jpg',
+        //     displacementImage: 'img/slider/displacement/1.jpg'
         // });
 
 

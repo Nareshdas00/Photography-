@@ -229,7 +229,7 @@
 }
 
 .theme-style--light.theme-style--brown .btn-five .btn-wrap .text-second:after {
-    content: url('../img/more/arrow-right-long-brown.png');
+    content: url('img/more/arrow-right-long-brown.png');
 }
 
 .theme-style--light.theme-style--brown .wptb-testimonial1 .wptb-item--inner .wptb-item--icon svg path {
@@ -439,14 +439,14 @@
 }
 
 .theme-style--light .wptb-agency-experience {
-    background-image: url('../img/background/bg-13-light.jpg') !important;
+    background-image: url('img/background/bg-13-light.jpg') !important;
 }
 
 /* Index-4 */
 
 .theme-style--light.theme-style--gradient {
     background-color: var(--color-black);
-    background-image: url('../img/background/bg-14-light.png');
+    background-image: url('img/background/bg-14-light.png');
 }
 
 .theme-style--light.theme-style--gradient .wptb-heading-two .wptb-item--subtitle {
