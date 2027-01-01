@@ -218,38 +218,67 @@ Description: Kimono - Photography Agency
         });
 
         // Slider Four
-        var SwiperSliderFour = new Swiper('.wptb-swiper-slider-four', {
-            loop: true,
-            autoplay: {
-                delay: 3000,
-            },
-            autoHeight: true,
-            speed: 2500,
-            slidesPerView: 1,
-            spaceBetween: 0,
-            centeredSlides: true,
-            grabCursor: true,
-            pagination: {
-                el: '.swiper-pagination',
-                clickable: true,
-            },
-            navigation: {
-                nextEl: '.swiper-button-next',
-                prevEl: '.swiper-button-prev',
-                clickable: true,
-            },
-            breakpoints: {
-                600: {
-                    slidesPerView: 2,
-                },
-                991: {
-                    slidesPerView: 3,
-                },
-                1400: {
-                    slidesPerView: 4,
-                },
-            }
-        });
+        // Slider Four - Banner Slider
+var SwiperSliderFour = new Swiper('.wptb-swiper-slider-four', {
+    loop: true,
+
+    autoplay: {
+        delay: 3000,
+        disableOnInteraction: false,
+    },
+
+    autoHeight: true,
+    speed: 1000,
+    slidesPerView: 1,
+    spaceBetween: 0,
+
+    centeredSlides: true,
+    grabCursor: true,
+
+    breakpoints: {
+        600: {
+            slidesPerView: 2,
+        },
+        991: {
+            slidesPerView: 3,
+        },
+        1400: {
+            slidesPerView: 4,
+        },
+    }
+});
+        // var SwiperSliderFour = new Swiper('.wptb-swiper-slider-four', {
+        //     loop: true,
+        //     autoplay: {
+        //         delay: 3000,
+        //     },
+        //     autoHeight: true,
+        //     speed: 2500,
+        //     slidesPerView: 1,
+        //     spaceBetween: 0,
+        //     centeredSlides: true,
+        //     grabCursor: true,
+        //     pagination: {
+        //         el: '.swiper-pagination',
+        //         clickable: true,
+        //     },
+        //     navigation: {
+        //         nextEl: '.swiper-button-next',
+        //         prevEl: '.swiper-button-prev',
+        //         clickable: true,
+        //     },
+        //     breakpoints: {
+        //         600: {
+        //             slidesPerView: 2,
+        //         },
+        //         991: {
+        //             slidesPerView: 3,
+        //         },
+        //         1400: {
+        //             slidesPerView: 4,
+        //         },
+        //     }
+        // });
 
         // Slider Five
         var SwiperSliderFive = new Swiper('.wptb-swiper-slider-five', {
